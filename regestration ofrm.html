@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <center> <h1 style="color: red;">SMIT Registration Form</h1></center>
+    <form action="regestration ofrm.html" method="post">
+        <fieldset style="width: auto;">
+            <legend><h3>Personal Information</h3></legend>
+            <label for="name">Name: *</label>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="father_name">Father's Name: *</label>
+          <input type="text" id="father_name" name="father_name" required><br><br>
+            <label for="email">Email: *</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="cnic_number">CNIC Number: *</label>
+            <input type="text" id="cnic_number" name="cnic_number" required><br><br>
+            <label for="dob">Date of Birth: *</label>
+            <input type="date" id="dob" name="dob" required><br><br>
+            <label for="gender">Gender: *</label>
+            <select id="gender" name="gender" required>
+                <option value="">Select your gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select><br><br>
+            <label for="phone">Phone Number: *</label>
+            <input type="tel" id="phone" name="phone" required><br><br>
+            <label for="address">Address: *</label>
+             <textarea id="address" name="address" rows="1" cols="30" required></textarea><br><br>
+        </fieldset>
+        <fieldset style="width: auto px;">
+            <legend><h3>Education Information</h3></legend>
+            <label for="education">Education Level: *</label>
+            <select id="education" name="education" required>
+                <option value="">Select your education level</option>
+                <option value="highschool">High School</option>
+                <option value="associate">Intermediate</option>
+                <option value="bachelor">Bachelor's Degree</option>
+                <option value="master">Master's Degree</option>
+                <option value="phd">PhD</option>
+                <option value="other">Other</option>
+            </select><br><br>
+             <label for="last_certificate">Upload your last education certificate: *</label>
+             <br><br>
+        <input type="file" name="last_certificate" id="last_certificate" required><br><br>
+        
+              <label for="cnic">Upload front side CNIC picture: *</label><br><br>
+              <input type="file" id="cnic" name="cnic" required><br><br>
+              <label for="cnic_back">Upload back side CNIC picture: *</label><br><br>
+              <input type="file" id="cnic_back" name="cnic_back" required><br><br>
+              <label for="father_cnic">Upload father's CNIC picture: *</label><br><br>
+              <input type="file" id="father_cnic" name="father_cnic" required><br><br>
+              
+       </fieldset>
+        <fieldset style="width: auto px;">
+            <legend><h3>Additional Information</h3></legend>
+            <label for="pictures">Upload your pictures: *</label><br><br>
+            <input type="file" name="pictures" id="pictures" required><br><br>
+                <label for="remarks">Remarks: *</label>
+                <textarea id="remarks" name="remarks" rows="1" cols="30" required></textarea><br><br>
+                <label for="source">How did you hear about us? *</label>
+                <select id="source" name="source" required>
+                    <option value="">Select an option</option>
+                    <option value="social_media">Social Media</option>
+                    <option value="friend">Friend</option>
+                    <option value="advertisement">Advertisement</option>
+                    <option value="other">Other</option>
+                </select><br><br>
+                <label for="hear">Any other source: *</label>
+                <input type="text" id="hear" name="hear"><br><br>
+        </fieldset>
+        </fieldset>
+        <fieldset style="width: auto px;">
+            <legend><h3>Course Selection</h3></legend>
+            <label for="course">Select Course: *</label>
+            <select id="course" name="course" required>
+                <option value="">Select a course</option>
+                <option value="computer_science">Computer Science</option>
+                <option value="business_administration">Business Administration</option>
+                <option value="engineering">Engineering</option>
+                <option value="medicine">Medicine</option>
+                <option value="arts">Arts</option>
+                <option value="other">Other</option>
+            </select><br><br>
+            <label for="course2">Select 2nd Course: *</label>
+            <select id="course2" name="course2" required>
+                <option value="">Select a course</option>
+                <option value="computer_science">Computer Science</option>
+                <option value="business_administration">Business Administration</option>
+                <option value="engineering">Engineering</option>
+                <option value="medicine">Medicine</option>
+                <option value="arts">Arts</option>
+                <option value="other">Other</option>
+            </select><br><br>
+            <label for="laptop">Do you have a laptop? *</label>
+            <input type="checkbox" id="laptop " name="laptop " required ><br><br>
+             <label for="experience">Do you have any prior experience in the selected courses? *</label>
+             <input type="checkbox" id="experience" name="experience" required><br><br>
+        </fieldset>
+       
+        <fieldset style="width: auto px;">
+            <legend><h3>Payment Information</h3></legend>
+            <label for="payment_method">Select Payment Method: *</label>
+            <select id="payment_method" name="payment_method" required>
+                <option value="">Select a payment method</option>
+                <option value="jazz_cash">Jazz Cash</option>
+                <option value="easypaisa">EasyPaisa</option>
+                <option value="credit_card">Credit Card</option>
+                <option value="debit_card">Debit Card</option>
+                <option value="paypal">PayPal</option>
+                <option value="bank_transfer">Bank Transfer</option>
+                <option value="other">Other</option>
+            </select><br><br>
+            <label for="transaction_id">Transaction ID: *</label>
+            <input type="text" id="transaction_id" name="transaction_id" required><br><br>
+             <label for="payment_receipt">Upload Payment Receipt: *</label><br><br>
+             <input type="file" id="payment_receipt" name="payment_receipt" required><br><br>
+             <label for="payment_date">Payment Date: *</label>
+             <input type="date" id="payment_date" name="payment_date" required><br><br>
+             <label for="payment_time">Payment Time: *</label>
+             <input type="time" id="payment_time" name="payment_time" required><br><br>
+        </fieldset>
+         <fieldset>
+            <legend><h3>Declaration</h3></legend>
+            <p>I hereby declare that the information provided above is true and correct to the best of my knowledge.<br> I understand that any false information may lead to disqualification from the registration process.</p>
+                <label for="declaration" style="color: red;">I agree to the declaration: *</label>
+                <input type="checkbox" id="declaration" name="declaration" required>
+        </fieldset>
+        <br>
+          <p>If you have any query please contact us at : <a href="mailto:anassadiqkhan54@gmail.com">anassadiqkhan54@gmail.com</a></p>
+        <input type="submit" value="Register" style="background-color: green; color: yellow; padding: 10px 20px; border: 2px solid red; border-radius: 5px; cursor: pointer;">
+    </form>
+</body>
+</html>
